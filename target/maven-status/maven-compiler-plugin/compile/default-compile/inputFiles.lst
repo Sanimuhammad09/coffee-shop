@@ -1,3 +1,9 @@
+/Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/adapter/ExternalPaymentService.java
+/Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/adapter/PaymentAdapter.java
+/Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/adapter/PaymentProcessor.java
+/Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/command/Command.java
+/Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/command/OrderInvoker.java
+/Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/command/PlaceOrderCommand.java
 /Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/core/CoffeeShop.java
 /Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/decorator/CoffeeDecorator.java
 /Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/decorator/MilkDecorator.java
@@ -13,3 +19,5 @@
 /Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/strategy/PlatinumStrategy.java
 /Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/strategy/PricingStrategy.java
 /Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/strategy/RegularStrategy.java
+/Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/template/CoffeePreparationTemplate.java
+/Users/hello/Documents/coffee-shop/src/main/java/com/coffeeshop/template/StandardCoffeePreparation.java
